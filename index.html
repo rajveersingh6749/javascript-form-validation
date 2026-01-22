@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form validation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>User Form:</h2>
+    <form id="userForm">
+      Name<span style="color: red">*</span>:
+      <input type="text" id="name" placeholder="name" />
+      <span id="name_error" style="color: red;"></span><br />
+
+      Email<span style="color: red">*</span>:
+      <input type="email" id="email" placeholder="email" />
+      <span id="email_error" style="color: red;"></span><br />
+
+      Age<span style="color: red">*</span>:
+      <input type="number" id="age" placeholder="age" min="1" max="99"/>
+      <span id="age_error" style="color: red;"></span><br />
+
+      Phone No.<span style="color: red">*</span>:
+      <input type="number" id="phone" placeholder="phone number" />
+      <span id="phone_error" style="color: red;"></span><br />
+
+      <div>
+        Gender<span style="color: red">*</span>:
+        <input type="radio" name="gender" value="Male" />Male
+        <input type="radio" name="gender" value="Female" />Female 
+        <span id="gender_error" style="color: red;"></span><br />
+      </div>
+
+      Skills<span style="color: red">*</span>:
+      <input type="checkbox" name="skills" value="HTML" />HTML
+      <input type="checkbox" name="skills" value="CSS" />CSS
+      <input type="checkbox" name="skills" value="JS" />JS <br />
+
+      Role<span style="color: red">*</span>:
+      <select id="role">
+        <option value="" disabled selected>Select</option>
+        <option>React</option>
+        <option>Frontend</option>
+        <option>Backend</option>
+        <option>Fullstack</option>
+      </select>
+      <br />
+
+      Experience (yrs)<span style="color: red">*</span>:
+      <input type="range" id="experience" min="0" max="10" value="0" />
+      <span id="experience_value">0</span><br />
+
+      Password<span style="color: red">*</span>:
+      <input type="password" id="password" placeholder="password" />
+      <span id="password_error" style="color: red;"></span><br />
+
+      Confirm Password<span style="color: red">*</span>:
+      <input
+        type="password"
+        id="confirmPassword"
+        placeholder="confirm password"
+      />
+      <span id="confirmPassword_error" style="color: red;"></span><br />
+
+      <button type="submit" id="submitBtn" disabled>Submit</button>
+      <button type="button" id="clearBtn">Clear</button>
+    </form>
+    <br />
+
+    <h2>User Table:</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Age</th>
+          <th>Phone No.</th>
+          <th>Gender</th>
+          <th>Skills</th>
+          <th>Role</th>
+          <th>Experience</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+  </body>
+</html>
